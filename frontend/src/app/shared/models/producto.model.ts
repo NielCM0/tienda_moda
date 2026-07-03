@@ -1,0 +1,3 @@
+export interface Producto { id?: number; nombre: string; codigoBarrasBase?: string; categoriaId: number; categoriaNombre?: string; precioCompra: number; precioVenta: number; descripcion?: string; activo?: boolean; stockTotal?: number; }
+export interface Variante { id?: number; talla: string; color: string; codigoBarras?: string; stockActual?: number; }
+export interface Categoria { id?: number; nombre: string; descripcion?: string; activo?: boolean; }
